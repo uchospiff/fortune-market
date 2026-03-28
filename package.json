@@ -5,6 +5,9 @@
     "private": true,
     "license": "MIT",
     "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
         "compile": "hardhat compile",
         "test": "npm run test:fast && npm run test:fork",
         "test:fast": "hardhat test test/payoutScenarios.ts",
@@ -35,6 +38,15 @@
         "@uniswap/v4-core": "github:Uniswap/v4-core#v4.0.0",
         "@uniswap/v4-periphery": "github:Uniswap/v4-periphery#v4.0.0",
         "dotenv": "^16.4.0",
-        "ethers": "^6.11.0"
+        "ethers": "^6.11.0",
+        "next": "^16.0.0",
+        "react": "^19.0.0",
+        "react-dom": "^19.0.0",
+        "ai": "^6.0.0",
+        "@ai-sdk/anthropic": "^0.0.45",
+        "zod": "^3.22.0",
+        "tailwindcss": "^3.4.0",
+        "autoprefixer": "^10.4.0",
+        "postcss": "^8.4.0"
     }
 }
