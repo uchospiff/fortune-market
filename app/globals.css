@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 0 0% 3%;
+  --primary: 221 83% 53%;
+  --secondary: 215 28% 17%;
+  --accent: 46 93% 54%;
+  --border: 220 13% 91%;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: 0 0% 3%;
+    --foreground: 0 0% 98%;
+    --primary: 221 83% 53%;
+    --secondary: 215 28% 17%;
+    --accent: 46 93% 54%;
+    --border: 217 33% 17%;
+  }
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply bg-background text-foreground;
+}
+
+html {
+  scroll-behavior: smooth;
+}
